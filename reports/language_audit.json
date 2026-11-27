@@ -1,0 +1,36 @@
+{
+  "message_sentence_rows": 1193,
+  "message_unique_sentences": 167,
+  "practice_sentences": 134,
+  "practice_sentences_seen_in_training": 131,
+  "train_quote_rows": 160,
+  "train_unique_quotes": 16,
+  "practice_quotes": 25,
+  "practice_quotes_seen_in_training": 25,
+  "blank_hours": 27,
+  "hour_counts": {
+    "1": 23,
+    "4": 24,
+    "12": 17,
+    "24": 24,
+    "48": 24,
+    "72": 21
+  },
+  "spoken_hours": [
+    1,
+    4,
+    12,
+    24,
+    48,
+    72
+  ],
+  "hours_at_72": 21,
+  "smallest_message_segment_cell": 4,
+  "smallest_option_segment_cell": 14,
+  "messages_with_evidence_language": 14,
+  "messages_with_accountability_language": 0,
+  "options_with_evidence_language": 20,
+  "options_with_accountability_language": 79,
+  "n_messages": 153,
+  "n_options": 160
+}

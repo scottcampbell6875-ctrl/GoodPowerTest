@@ -1,0 +1,6 @@
+event_id,event_type,severity,description
+EVT-E128,price_spike,3,"Monthly energy charges in Riverton rose 34% in March, the program's largest jump since launch. A billing-system change made by the Clean Power Program caused the spike. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-8463,outage,3,"A severe storm knocked out power to 297 Riverton homes for up to 12 hours. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-16EE,misinformation_viral,1,A viral post falsely claims heat pumps 'don't work in winter' and that the program will raise taxes. Officials describe the impact as limited.
+EVT-F009,safety_incident,3,"A battery storage unit installed by the program overheated near Riverton Elementary; 1041 people were evacuated. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-E6EC,policy_announcement,1,"The program will require heat pumps in all new construction, effective in January. Officials describe the impact as limited."

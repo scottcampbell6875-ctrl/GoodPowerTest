@@ -1,0 +1,4 @@
+event_id,target,strategy,messenger,tone,response_hours,response_text
+EVT-XXXX,A,explain_with_data,expert,factual,4,"Full statement text here..."
+EVT-XXXX,A+B,community_forum,peer,empathetic,1,"..."
+EVT-XXXX,ALL,apologize_and_act,official,empathetic,1,"..."

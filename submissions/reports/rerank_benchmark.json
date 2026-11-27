@@ -1,0 +1,77 @@
+{
+  "fingerprint": "63ef355206b4e03e913be8fc72e25844c11619f8f198cf86fec52880cc3e0a97",
+  "matched": true,
+  "k": 20,
+  "events": {
+    "EVT-E128": {
+      "A": {
+        "winner": "EVT-E128-013",
+        "segment_rank": 5
+      },
+      "A+B": {
+        "winner": "EVT-E128-037",
+        "segment_rank": 3
+      },
+      "ALL": {
+        "winner": "EVT-E128-037",
+        "segment_rank": 3
+      }
+    },
+    "EVT-8463": {
+      "A": {
+        "winner": "EVT-8463-043",
+        "segment_rank": 4
+      },
+      "A+B": {
+        "winner": "EVT-8463-037",
+        "segment_rank": 1
+      },
+      "ALL": {
+        "winner": "EVT-8463-037",
+        "segment_rank": 1
+      }
+    },
+    "EVT-16EE": {
+      "A": {
+        "winner": "EVT-16EE-013",
+        "segment_rank": 8
+      },
+      "A+B": {
+        "winner": "EVT-16EE-007",
+        "segment_rank": 1
+      },
+      "ALL": {
+        "winner": "EVT-16EE-007",
+        "segment_rank": 1
+      }
+    },
+    "EVT-F009": {
+      "A": {
+        "winner": "EVT-F009-013",
+        "segment_rank": 8
+      },
+      "A+B": {
+        "winner": "EVT-F009-007",
+        "segment_rank": 1
+      },
+      "ALL": {
+        "winner": "EVT-F009-007",
+        "segment_rank": 1
+      }
+    },
+    "EVT-E6EC": {
+      "A": {
+        "winner": "EVT-E6EC-013",
+        "segment_rank": 8
+      },
+      "A+B": {
+        "winner": "EVT-E6EC-007",
+        "segment_rank": 2
+      },
+      "ALL": {
+        "winner": "EVT-E6EC-007",
+        "segment_rank": 2
+      }
+    }
+  }
+}

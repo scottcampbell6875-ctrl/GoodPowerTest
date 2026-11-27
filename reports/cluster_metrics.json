@@ -1,0 +1,31 @@
+{
+  "rule": "Five KMeans seeds each apply the single-seed rule: NEW if distance to the nearest of the three segment centroids exceeds the 95th percentile of labeled residents' distances to their own centroid, or if a four-group fit has a group with no segment majority of 50 percent and the resident is closer to that group. The resident is NEW only when that flag is true in most seeds. Otherwise the segment is the majority vote.",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "labels_moved_vs_single_seed": 0,
+  "threshold": 4.975128427990117,
+  "silhouette_k3": 0.1358161688403473,
+  "silhouette_k4": 0.12657641853896398,
+  "adjusted_rand_k3": 0.7381078609035093,
+  "labeled_match_accuracy": 0.91125,
+  "holdout_match_accuracy": 0.9266666666666666,
+  "k4_purity": {
+    "0": 0.908256880733945,
+    "1": 0.904320987654321,
+    "2": 0.9296066252587992,
+    "3": 0.8236775818639799
+  },
+  "impure_clusters": [],
+  "counts": {
+    "A": 301,
+    "B": 151,
+    "C": 87,
+    "NEW": 61
+  },
+  "n_unlabeled": 600
+}

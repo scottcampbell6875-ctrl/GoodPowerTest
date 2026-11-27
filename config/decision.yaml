@@ -1,0 +1,22 @@
+seed: 42
+segments: [A, B, C]
+targets: [A, A+B, ALL]
+weights:
+  A: {A: 1.0, B: 0.0, C: 0.0}
+  A+B: {A: 0.625, B: 0.375, C: 0.0}
+  ALL: {A: 0.5, B: 0.3, C: 0.2}
+hours: [1, 4, 12, 24, 48, 72]
+n_splits: 5
+engaged_threshold: 0.5
+strategies:
+  - apologize_and_act
+  - explain_with_data
+  - compensate
+  - community_forum
+  - deflect
+  - no_comment
+messengers: [expert, peer, official, celebrity, utility]
+tones: [empathetic, factual, defensive]
+ship_outcomes:
+  message: support_change
+  event: trust_change

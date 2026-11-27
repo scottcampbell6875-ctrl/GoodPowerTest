@@ -1,0 +1,26 @@
+event_id,option_id,response_text,messenger,response_hours
+EVT-E128,EVT-E128-O1,"72 hours after the news broke, Mayor Patel's office said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",official,72.0
+EVT-E128,EVT-E128-O2,No public statement was issued.,none,
+EVT-E128,EVT-E128-O3,"1 hour after the news broke, Riverton Electric & Gas said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",utility,1.0
+EVT-E128,EVT-E128-O4,"1 hour after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",expert,1.0
+EVT-E128,EVT-E128-O5,"4 hours after the news broke, the RE&G communications team said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",utility,4.0
+EVT-8463,EVT-8463-O1,"1 hour after the news broke, Riverton University Energy Lab researchers said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",expert,1.0
+EVT-8463,EVT-8463-O2,No public statement was issued.,none,
+EVT-8463,EVT-8463-O3,"12 hours after the news broke, the Elm Street neighborhood association said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",peer,12.0
+EVT-8463,EVT-8463-O4,"24 hours after the news broke, Riverton Electric & Gas said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",utility,24.0
+EVT-8463,EVT-8463-O5,"1 hour after the news broke, Maria Alvarez, a resident volunteer with the program said: ""This was caused by external factors. The program is operating as designed.""",peer,1.0
+EVT-16EE,EVT-16EE-O1,"12 hours after the news broke, the Riverton Town Council said: ""The data clearly shows the program is working, despite what some are saying.""",official,12.0
+EVT-16EE,EVT-16EE-O2,"1 hour after the news broke, Riverton University Energy Lab researchers said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",expert,1.0
+EVT-16EE,EVT-16EE-O3,"12 hours after the news broke, Mayor Patel's office said: ""Mistakes happen in any large program. We regret the inconvenience and are making adjustments.""",official,12.0
+EVT-16EE,EVT-16EE-O4,No public statement was issued.,none,
+EVT-16EE,EVT-16EE-O5,"72 hours after the news broke, Mayor Patel's office said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",official,72.0
+EVT-F009,EVT-F009-O1,"1 hour after the news broke, Olympian Kayla Moon said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",celebrity,1.0
+EVT-F009,EVT-F009-O2,"24 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",expert,24.0
+EVT-F009,EVT-F009-O3,No public statement was issued.,none,
+EVT-F009,EVT-F009-O4,"1 hour after the news broke, Riverton University Energy Lab researchers said: ""The data clearly shows the program is working, despite what some are saying.""",expert,1.0
+EVT-F009,EVT-F009-O5,"4 hours after the news broke, Olympian Kayla Moon said: ""We want to hear from you directly. Please join us at an open community meeting to share your concerns.""",celebrity,4.0
+EVT-E6EC,EVT-E6EC-O1,"72 hours after the news broke, Olympian Kayla Moon said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",celebrity,72.0
+EVT-E6EC,EVT-E6EC-O2,"24 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",expert,24.0
+EVT-E6EC,EVT-E6EC-O3,"12 hours after the news broke, the Elm Street neighborhood association said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",peer,12.0
+EVT-E6EC,EVT-E6EC-O4,"12 hours after the news broke, the RE&G communications team said: ""Here is a full breakdown of what happened, with data and sources, and what it means for your household.""",utility,12.0
+EVT-E6EC,EVT-E6EC-O5,No public statement was issued.,none,

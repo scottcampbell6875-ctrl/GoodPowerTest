@@ -1,0 +1,4 @@
+option_id,segment,pred_trust_change
+EVT-XXXX-O1,A,0.30
+EVT-XXXX-O1,B,-0.20
+EVT-XXXX-O1,C,0.05

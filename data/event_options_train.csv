@@ -1,0 +1,161 @@
+event_id,option_id,response_text,messenger,response_hours
+EVT-390E,EVT-390E-O1,"48 hours after the news broke, actor and Riverton native Jordan Reyes said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",celebrity,48.0
+EVT-390E,EVT-390E-O2,"24 hours after the news broke, Mayor Patel's office said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",official,24.0
+EVT-390E,EVT-390E-O3,"24 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",expert,24.0
+EVT-390E,EVT-390E-O4,"24 hours after the news broke, actor and Riverton native Jordan Reyes said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",celebrity,24.0
+EVT-5E9D,EVT-5E9D-O1,"12 hours after the news broke, the Riverton Town Council said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",official,12.0
+EVT-5E9D,EVT-5E9D-O2,"48 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We share your frustration, but this situation is the result of factors outside the program's control.""",expert,48.0
+EVT-5E9D,EVT-5E9D-O3,"48 hours after the news broke, Riverton University Energy Lab researchers said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",expert,48.0
+EVT-5E9D,EVT-5E9D-O4,"4 hours after the news broke, Mayor Patel's office said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",official,4.0
+EVT-599A,EVT-599A-O1,"72 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""Mistakes happen in any large program. We regret the inconvenience and are making adjustments.""",expert,72.0
+EVT-599A,EVT-599A-O2,"48 hours after the news broke, Mayor Patel's office said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",official,48.0
+EVT-599A,EVT-599A-O3,"4 hours after the news broke, Mayor Patel's office said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",official,4.0
+EVT-599A,EVT-599A-O4,"24 hours after the news broke, Riverton University Energy Lab researchers said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",expert,24.0
+EVT-C43E,EVT-C43E-O1,"48 hours after the news broke, the Riverton Town Council said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",official,48.0
+EVT-C43E,EVT-C43E-O2,"1 hour after the news broke, actor and Riverton native Jordan Reyes said: ""Mistakes happen in any large program. We regret the inconvenience and are making adjustments.""",celebrity,1.0
+EVT-C43E,EVT-C43E-O3,"1 hour after the news broke, the Elm Street neighborhood association said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",peer,1.0
+EVT-C43E,EVT-C43E-O4,No public statement was issued.,none,
+EVT-4A24,EVT-4A24-O1,"48 hours after the news broke, Riverton Electric & Gas said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",utility,48.0
+EVT-4A24,EVT-4A24-O2,"24 hours after the news broke, Mayor Patel's office said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",official,24.0
+EVT-4A24,EVT-4A24-O3,"4 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We share your frustration, but this situation is the result of factors outside the program's control.""",expert,4.0
+EVT-4A24,EVT-4A24-O4,No public statement was issued.,none,
+EVT-E1FA,EVT-E1FA-O1,"12 hours after the news broke, Riverton Electric & Gas said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",utility,12.0
+EVT-E1FA,EVT-E1FA-O2,"72 hours after the news broke, Mayor Patel's office said: ""Here is a full breakdown of what happened, with data and sources, and what it means for your household.""",official,72.0
+EVT-E1FA,EVT-E1FA-O3,"4 hours after the news broke, Olympian Kayla Moon said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",celebrity,4.0
+EVT-E1FA,EVT-E1FA-O4,No public statement was issued.,none,
+EVT-FA82,EVT-FA82-O1,No public statement was issued.,none,
+EVT-FA82,EVT-FA82-O2,"24 hours after the news broke, actor and Riverton native Jordan Reyes said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",celebrity,24.0
+EVT-FA82,EVT-FA82-O3,"1 hour after the news broke, the Riverton Town Council said: ""We want to hear from you directly. Please join us at an open community meeting to share your concerns.""",official,1.0
+EVT-FA82,EVT-FA82-O4,"12 hours after the news broke, Riverton University Energy Lab researchers said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",expert,12.0
+EVT-DB46,EVT-DB46-O1,"4 hours after the news broke, Mayor Patel's office said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",official,4.0
+EVT-DB46,EVT-DB46-O2,"48 hours after the news broke, the Elm Street neighborhood association said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",peer,48.0
+EVT-DB46,EVT-DB46-O3,"1 hour after the news broke, the RE&G communications team said: ""We want to hear from you directly. Please join us at an open community meeting to share your concerns.""",utility,1.0
+EVT-DB46,EVT-DB46-O4,"72 hours after the news broke, Maria Alvarez, a resident volunteer with the program said: ""Here is a full breakdown of what happened, with data and sources, and what it means for your household.""",peer,72.0
+EVT-182F,EVT-182F-O1,No public statement was issued.,none,
+EVT-182F,EVT-182F-O2,"1 hour after the news broke, the RE&G communications team said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",utility,1.0
+EVT-182F,EVT-182F-O3,"1 hour after the news broke, Olympian Kayla Moon said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",celebrity,1.0
+EVT-182F,EVT-182F-O4,"48 hours after the news broke, the Elm Street neighborhood association said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",peer,48.0
+EVT-E83E,EVT-E83E-O1,"12 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",expert,12.0
+EVT-E83E,EVT-E83E-O2,"48 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",expert,48.0
+EVT-E83E,EVT-E83E-O3,No public statement was issued.,none,
+EVT-E83E,EVT-E83E-O4,"24 hours after the news broke, Riverton University Energy Lab researchers said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",expert,24.0
+EVT-C8C1,EVT-C8C1-O1,"12 hours after the news broke, Riverton Electric & Gas said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",utility,12.0
+EVT-C8C1,EVT-C8C1-O2,No public statement was issued.,none,
+EVT-C8C1,EVT-C8C1-O3,"24 hours after the news broke, the Riverton Town Council said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",official,24.0
+EVT-C8C1,EVT-C8C1-O4,"48 hours after the news broke, actor and Riverton native Jordan Reyes said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",celebrity,48.0
+EVT-28C2,EVT-28C2-O1,"48 hours after the news broke, Riverton University Energy Lab researchers said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",expert,48.0
+EVT-28C2,EVT-28C2-O2,"72 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",expert,72.0
+EVT-28C2,EVT-28C2-O3,"72 hours after the news broke, Maria Alvarez, a resident volunteer with the program said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",peer,72.0
+EVT-28C2,EVT-28C2-O4,"4 hours after the news broke, Riverton Electric & Gas said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",utility,4.0
+EVT-7A30,EVT-7A30-O1,"72 hours after the news broke, Olympian Kayla Moon said: ""Mistakes happen in any large program. We regret the inconvenience and are making adjustments.""",celebrity,72.0
+EVT-7A30,EVT-7A30-O2,"1 hour after the news broke, Mayor Patel's office said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",official,1.0
+EVT-7A30,EVT-7A30-O3,"48 hours after the news broke, Olympian Kayla Moon said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",celebrity,48.0
+EVT-7A30,EVT-7A30-O4,"4 hours after the news broke, the Elm Street neighborhood association said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",peer,4.0
+EVT-7764,EVT-7764-O1,"24 hours after the news broke, the Elm Street neighborhood association said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",peer,24.0
+EVT-7764,EVT-7764-O2,No public statement was issued.,none,
+EVT-7764,EVT-7764-O3,"72 hours after the news broke, the Riverton Town Council said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",official,72.0
+EVT-7764,EVT-7764-O4,"1 hour after the news broke, the RE&G communications team said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",utility,1.0
+EVT-D3A8,EVT-D3A8-O1,"48 hours after the news broke, the Riverton Town Council said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",official,48.0
+EVT-D3A8,EVT-D3A8-O2,"24 hours after the news broke, Riverton University Energy Lab researchers said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",expert,24.0
+EVT-D3A8,EVT-D3A8-O3,"72 hours after the news broke, the RE&G communications team said: ""Here is a full breakdown of what happened, with data and sources, and what it means for your household.""",utility,72.0
+EVT-D3A8,EVT-D3A8-O4,"48 hours after the news broke, Riverton University Energy Lab researchers said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",expert,48.0
+EVT-EFF5,EVT-EFF5-O1,No public statement was issued.,none,
+EVT-EFF5,EVT-EFF5-O2,"72 hours after the news broke, the Elm Street neighborhood association said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",peer,72.0
+EVT-EFF5,EVT-EFF5-O3,"4 hours after the news broke, Riverton University Energy Lab researchers said: ""The data clearly shows the program is working, despite what some are saying.""",expert,4.0
+EVT-EFF5,EVT-EFF5-O4,"4 hours after the news broke, Riverton Electric & Gas said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",utility,4.0
+EVT-5C9B,EVT-5C9B-O1,"1 hour after the news broke, Riverton University Energy Lab researchers said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",expert,1.0
+EVT-5C9B,EVT-5C9B-O2,"12 hours after the news broke, actor and Riverton native Jordan Reyes said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",celebrity,12.0
+EVT-5C9B,EVT-5C9B-O3,"72 hours after the news broke, actor and Riverton native Jordan Reyes said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",celebrity,72.0
+EVT-5C9B,EVT-5C9B-O4,No public statement was issued.,none,
+EVT-3D9B,EVT-3D9B-O1,No public statement was issued.,none,
+EVT-3D9B,EVT-3D9B-O2,"72 hours after the news broke, the Elm Street neighborhood association said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",peer,72.0
+EVT-3D9B,EVT-3D9B-O3,"72 hours after the news broke, the Riverton Town Council said: ""We want to hear from you directly. Please join us at an open community meeting to share your concerns.""",official,72.0
+EVT-3D9B,EVT-3D9B-O4,"12 hours after the news broke, the Elm Street neighborhood association said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",peer,12.0
+EVT-B8A7,EVT-B8A7-O1,"48 hours after the news broke, Riverton University Energy Lab researchers said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",expert,48.0
+EVT-B8A7,EVT-B8A7-O2,"4 hours after the news broke, actor and Riverton native Jordan Reyes said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",celebrity,4.0
+EVT-B8A7,EVT-B8A7-O3,No public statement was issued.,none,
+EVT-B8A7,EVT-B8A7-O4,"12 hours after the news broke, the Elm Street neighborhood association said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",peer,12.0
+EVT-C5F5,EVT-C5F5-O1,"1 hour after the news broke, the Elm Street neighborhood association said: ""Mistakes happen in any large program. We regret the inconvenience and are making adjustments.""",peer,1.0
+EVT-C5F5,EVT-C5F5-O2,No public statement was issued.,none,
+EVT-C5F5,EVT-C5F5-O3,"4 hours after the news broke, actor and Riverton native Jordan Reyes said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",celebrity,4.0
+EVT-C5F5,EVT-C5F5-O4,"24 hours after the news broke, Mayor Patel's office said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",official,24.0
+EVT-A7BC,EVT-A7BC-O1,"24 hours after the news broke, the Elm Street neighborhood association said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",peer,24.0
+EVT-A7BC,EVT-A7BC-O2,"1 hour after the news broke, Riverton Electric & Gas said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",utility,1.0
+EVT-A7BC,EVT-A7BC-O3,"48 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",expert,48.0
+EVT-A7BC,EVT-A7BC-O4,"12 hours after the news broke, Riverton Electric & Gas said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",utility,12.0
+EVT-85C2,EVT-85C2-O1,"4 hours after the news broke, Olympian Kayla Moon said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",celebrity,4.0
+EVT-85C2,EVT-85C2-O2,"48 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",expert,48.0
+EVT-85C2,EVT-85C2-O3,No public statement was issued.,none,
+EVT-85C2,EVT-85C2-O4,"72 hours after the news broke, Mayor Patel's office said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",official,72.0
+EVT-1557,EVT-1557-O1,"12 hours after the news broke, the Riverton Town Council said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",official,12.0
+EVT-1557,EVT-1557-O2,"1 hour after the news broke, Olympian Kayla Moon said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",celebrity,1.0
+EVT-1557,EVT-1557-O3,"48 hours after the news broke, Riverton Electric & Gas said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",utility,48.0
+EVT-1557,EVT-1557-O4,"1 hour after the news broke, the Riverton Town Council said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",official,1.0
+EVT-5051,EVT-5051-O1,"72 hours after the news broke, the Riverton Town Council said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",official,72.0
+EVT-5051,EVT-5051-O2,"24 hours after the news broke, the RE&G communications team said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",utility,24.0
+EVT-5051,EVT-5051-O3,"1 hour after the news broke, the RE&G communications team said: ""The data clearly shows the program is working, despite what some are saying.""",utility,1.0
+EVT-5051,EVT-5051-O4,No public statement was issued.,none,
+EVT-5ED0,EVT-5ED0-O1,"48 hours after the news broke, the RE&G communications team said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",utility,48.0
+EVT-5ED0,EVT-5ED0-O2,"1 hour after the news broke, Maria Alvarez, a resident volunteer with the program said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",peer,1.0
+EVT-5ED0,EVT-5ED0-O3,No public statement was issued.,none,
+EVT-5ED0,EVT-5ED0-O4,"72 hours after the news broke, Riverton University Energy Lab researchers said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",expert,72.0
+EVT-723D,EVT-723D-O1,No public statement was issued.,none,
+EVT-723D,EVT-723D-O2,"4 hours after the news broke, the Elm Street neighborhood association said: ""We want to hear from you directly. Please join us at an open community meeting to share your concerns.""",peer,4.0
+EVT-723D,EVT-723D-O3,"1 hour after the news broke, the RE&G communications team said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",utility,1.0
+EVT-723D,EVT-723D-O4,"12 hours after the news broke, the RE&G communications team said: ""The data clearly shows the program is working, despite what some are saying.""",utility,12.0
+EVT-4588,EVT-4588-O1,"4 hours after the news broke, Riverton University Energy Lab researchers said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",expert,4.0
+EVT-4588,EVT-4588-O2,"1 hour after the news broke, Maria Alvarez, a resident volunteer with the program said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",peer,1.0
+EVT-4588,EVT-4588-O3,"48 hours after the news broke, actor and Riverton native Jordan Reyes said: ""Mistakes happen in any large program. We regret the inconvenience and are making adjustments.""",celebrity,48.0
+EVT-4588,EVT-4588-O4,No public statement was issued.,none,
+EVT-2899,EVT-2899-O1,"24 hours after the news broke, the Elm Street neighborhood association said: ""This was caused by external factors. The program is operating as designed.""",peer,24.0
+EVT-2899,EVT-2899-O2,"1 hour after the news broke, Olympian Kayla Moon said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",celebrity,1.0
+EVT-2899,EVT-2899-O3,"24 hours after the news broke, the Riverton Town Council said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",official,24.0
+EVT-2899,EVT-2899-O4,"24 hours after the news broke, Mayor Patel's office said: ""Here is a full breakdown of what happened, with data and sources, and what it means for your household.""",official,24.0
+EVT-B390,EVT-B390-O1,"12 hours after the news broke, Mayor Patel's office said: ""The data clearly shows the program is working, despite what some are saying.""",official,12.0
+EVT-B390,EVT-B390-O2,No public statement was issued.,none,
+EVT-B390,EVT-B390-O3,"4 hours after the news broke, the Riverton Town Council said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",official,4.0
+EVT-B390,EVT-B390-O4,"1 hour after the news broke, the RE&G communications team said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",utility,1.0
+EVT-1657,EVT-1657-O1,"4 hours after the news broke, Olympian Kayla Moon said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",celebrity,4.0
+EVT-1657,EVT-1657-O2,No public statement was issued.,none,
+EVT-1657,EVT-1657-O3,"1 hour after the news broke, the RE&G communications team said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",utility,1.0
+EVT-1657,EVT-1657-O4,"1 hour after the news broke, Riverton University Energy Lab researchers said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",expert,1.0
+EVT-A4B2,EVT-A4B2-O1,"72 hours after the news broke, Riverton Electric & Gas said: ""We want to hear from you directly. Please join us at an open community meeting to share your concerns.""",utility,72.0
+EVT-A4B2,EVT-A4B2-O2,"12 hours after the news broke, Mayor Patel's office said: ""Here is a full breakdown of what happened, with data and sources, and what it means for your household.""",official,12.0
+EVT-A4B2,EVT-A4B2-O3,"24 hours after the news broke, the Elm Street neighborhood association said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",peer,24.0
+EVT-A4B2,EVT-A4B2-O4,No public statement was issued.,none,
+EVT-C8DD,EVT-C8DD-O1,"72 hours after the news broke, the Riverton Town Council said: ""We understand the burden this puts on families, so every affected household will receive a bill credit.""",official,72.0
+EVT-C8DD,EVT-C8DD-O2,"48 hours after the news broke, Mayor Patel's office said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",official,48.0
+EVT-C8DD,EVT-C8DD-O3,"72 hours after the news broke, Riverton Electric & Gas said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",utility,72.0
+EVT-C8DD,EVT-C8DD-O4,"24 hours after the news broke, actor and Riverton native Jordan Reyes said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",celebrity,24.0
+EVT-1E25,EVT-1E25-O1,"4 hours after the news broke, Mayor Patel's office said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",official,4.0
+EVT-1E25,EVT-1E25-O2,No public statement was issued.,none,
+EVT-1E25,EVT-1E25-O3,"4 hours after the news broke, Riverton University Energy Lab researchers said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",expert,4.0
+EVT-1E25,EVT-1E25-O4,"12 hours after the news broke, actor and Riverton native Jordan Reyes said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",celebrity,12.0
+EVT-D545,EVT-D545-O1,"24 hours after the news broke, the Elm Street neighborhood association said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",peer,24.0
+EVT-D545,EVT-D545-O2,No public statement was issued.,none,
+EVT-D545,EVT-D545-O3,"24 hours after the news broke, the Riverton Town Council said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",official,24.0
+EVT-D545,EVT-D545-O4,"24 hours after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""Mistakes happen in any large program. We regret the inconvenience and are making adjustments.""",expert,24.0
+EVT-62C1,EVT-62C1-O1,"4 hours after the news broke, the Elm Street neighborhood association said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",peer,4.0
+EVT-62C1,EVT-62C1-O2,"4 hours after the news broke, the Riverton Town Council said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",official,4.0
+EVT-62C1,EVT-62C1-O3,No public statement was issued.,none,
+EVT-62C1,EVT-62C1-O4,"4 hours after the news broke, Riverton Electric & Gas said: ""We share your frustration, but this situation is the result of factors outside the program's control.""",utility,4.0
+EVT-4ECB,EVT-4ECB-O1,"48 hours after the news broke, the Elm Street neighborhood association said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",peer,48.0
+EVT-4ECB,EVT-4ECB-O2,"4 hours after the news broke, Olympian Kayla Moon said: ""Affected customers will receive an automatic credit on their next statement. No action is needed.""",celebrity,4.0
+EVT-4ECB,EVT-4ECB-O3,"12 hours after the news broke, the Riverton Town Council said: ""We know this is worrying. Here are the facts, with the numbers, so you can judge for yourself.""",official,12.0
+EVT-4ECB,EVT-4ECB-O4,"72 hours after the news broke, the Elm Street neighborhood association said: ""We want to hear from you directly. Please join us at an open community meeting to share your concerns.""",peer,72.0
+EVT-97FE,EVT-97FE-O1,"24 hours after the news broke, actor and Riverton native Jordan Reyes said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",celebrity,24.0
+EVT-97FE,EVT-97FE-O2,No public statement was issued.,none,
+EVT-97FE,EVT-97FE-O3,"4 hours after the news broke, Maria Alvarez, a resident volunteer with the program said: ""We made a mistake. Here is what went wrong and the three corrective actions now underway.""",peer,4.0
+EVT-97FE,EVT-97FE-O4,"1 hour after the news broke, Dr. Lena Ortiz, the program's independent energy advisor said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",expert,1.0
+EVT-1C84,EVT-1C84-O1,No public statement was issued.,none,
+EVT-1C84,EVT-1C84-O2,"24 hours after the news broke, Mayor Patel's office said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",official,24.0
+EVT-1C84,EVT-1C84-O3,"48 hours after the news broke, Maria Alvarez, a resident volunteer with the program said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",peer,48.0
+EVT-1C84,EVT-1C84-O4,"48 hours after the news broke, Olympian Kayla Moon said: ""The data clearly shows the program is working, despite what some are saying.""",celebrity,48.0
+EVT-3861,EVT-3861-O1,"1 hour after the news broke, Riverton University Energy Lab researchers said: ""Although we are not at fault, we will offer a one-time credit as a goodwill gesture.""",expert,1.0
+EVT-3861,EVT-3861-O2,No public statement was issued.,none,
+EVT-3861,EVT-3861-O3,"72 hours after the news broke, Mayor Patel's office said: ""We will hold a meeting to clear up the misunderstandings that have spread.""",official,72.0
+EVT-3861,EVT-3861-O4,"12 hours after the news broke, the RE&G communications team said: ""Here is a full breakdown of what happened, with data and sources, and what it means for your household.""",utility,12.0
+EVT-B4CC,EVT-B4CC-O1,"4 hours after the news broke, Maria Alvarez, a resident volunteer with the program said: ""A public Q&A session will be held at the library on Thursday at 7pm. Engineers will answer questions.""",peer,4.0
+EVT-B4CC,EVT-B4CC-O2,"72 hours after the news broke, the Elm Street neighborhood association said: ""The program is not responsible for this. Claims otherwise are simply wrong.""",peer,72.0
+EVT-B4CC,EVT-B4CC-O3,"24 hours after the news broke, the Riverton Town Council said: ""The data clearly shows the program is working, despite what some are saying.""",official,24.0
+EVT-B4CC,EVT-B4CC-O4,"12 hours after the news broke, Riverton University Energy Lab researchers said: ""We're truly sorry. You deserved better, and we're fixing it: here are the concrete steps we're taking this week.""",expert,12.0

@@ -1,0 +1,4 @@
+message_id,segment,pred_support_change
+MSG-XXXX,A,0.42
+MSG-XXXX,B,-0.10
+MSG-XXXX,C,0.25

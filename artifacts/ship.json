@@ -1,0 +1,41 @@
+{
+  "ship": {
+    "message": "nn_blend",
+    "event": "nn_blend"
+  },
+  "reasons": {
+    "message": "nn_blend regret 0.1080 is lower than the best single model (lgbm at 0.2484) on held-out support_change.",
+    "event": "nn_blend regret 0.0231 is lower than the best single model (ridge at 0.0282) on held-out trust_change."
+  },
+  "text_params": {
+    "message": {
+      "max_features": 1200,
+      "ridge_alpha": 1.0,
+      "svd_components": 64
+    },
+    "event": {
+      "max_features": 400,
+      "ridge_alpha": 0.3,
+      "svd_components": 64
+    }
+  },
+  "bootstrap": {
+    "message": {
+      "mean": 0.1280662322708326,
+      "low": 0.06751008488563062,
+      "high": 0.21517312949551595
+    },
+    "event": {
+      "mean": 0.02219914080385168,
+      "low": 0.009686187269307705,
+      "high": 0.03933923704578773
+    }
+  },
+  "message_error_sd": {
+    "A": 0.2180386100773451,
+    "B": 0.25896290130924887,
+    "C": 0.34219809580777766
+  },
+  "ensemble": "nested",
+  "fingerprint": "63ef355206b4e03e913be8fc72e25844c11619f8f198cf86fec52880cc3e0a97"
+}

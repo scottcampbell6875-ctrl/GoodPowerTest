@@ -1,0 +1,12 @@
+{
+  "messages": "data/messages_practice.csv",
+  "events": "data/events_practice.csv",
+  "options": "data/event_options_practice.csv",
+  "out": "submissions",
+  "ship": {
+    "message": "nn_blend",
+    "event": "nn_blend"
+  },
+  "ensemble": "nested",
+  "fingerprint": "63ef355206b4e03e913be8fc72e25844c11619f8f198cf86fec52880cc3e0a97"
+}

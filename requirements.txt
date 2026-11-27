@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=2.0
+scikit-learn==1.9.1
+lightgbm==4.7.0
+scipy>=1.11
+joblib==1.6.0
+pydantic==2.14.4
+pyyaml==6.0.4
+fastapi==0.165.0
+uvicorn==0.54.0
+pytest==9.2.0
+reportlab==5.1.2

@@ -1,0 +1,41 @@
+event_id,event_type,severity,description
+EVT-390E,outage,3,"A fault in newly installed program equipment left 720 households dark for 17 hours. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-5E9D,funding_win,1,Riverton won a $267M federal grant to expand the program.
+EVT-599A,safety_incident,1,A gas leak unrelated to the program forced evacuation of 304 homes on the East Side. Officials describe the impact as limited.
+EVT-C43E,price_spike,2,Statewide fuel costs drove a 29% increase in Riverton energy bills this July. Hundreds of households are affected.
+EVT-4A24,misinformation_viral,2,"A program flyer with an incorrect savings figure went viral, and residents say they were misled. Hundreds of households are affected."
+EVT-E1FA,price_spike,2,Residents opened their March bills to find rates up 28% over last month. A billing-system change made by the Clean Power Program caused the spike. Hundreds of households are affected.
+EVT-FA82,outage,3,"A fault in newly installed program equipment left 744 households dark for 15 hours. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-DB46,outage,1,A fault in newly installed program equipment left 308 households dark for 9 hours. Officials describe the impact as limited.
+EVT-182F,price_spike,2,A regional wholesale gas price surge pushed Riverton bills up 25% in January. Hundreds of households are affected.
+EVT-E83E,misinformation_viral,3,"A program flyer with an incorrect savings figure went viral, and residents say they were misled. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-C8C1,misinformation_viral,1,A video claiming community solar panels cause health problems has been shared 277 times. Officials describe the impact as limited.
+EVT-28C2,price_spike,3,"Residents opened their October bills to find rates up 35% over last month. A billing-system change made by the Clean Power Program caused the spike. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-7A30,safety_incident,3,"A contractor working for the program was injured after a ladder fall at a solar install. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-7764,safety_incident,1,A transformer fire at a regional facility sent smoke over Riverton. Officials describe the impact as limited.
+EVT-D3A8,price_spike,1,"Monthly energy charges in Riverton rose 16% in October, the program's largest jump since launch. A billing-system change made by the Clean Power Program caused the spike. Officials describe the impact as limited."
+EVT-EFF5,outage,3,"Roughly 270 homes lost power for up to 13 hours after a new program substation failed. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-5C9B,safety_incident,2,A gas leak unrelated to the program forced evacuation of 302 homes on the East Side. Hundreds of households are affected.
+EVT-3D9B,misinformation_viral,3,"A program flyer with an incorrect savings figure went viral, and residents say they were misled. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-B8A7,price_spike,3,"A regional wholesale gas price surge pushed Riverton bills up 35% in October. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-C5F5,price_spike,2,Residents opened their January bills to find rates up 25% over last month. A billing-system change made by the Clean Power Program caused the spike. Hundreds of households are affected.
+EVT-A7BC,safety_incident,1,A gas leak unrelated to the program forced evacuation of 153 homes on the East Side. Officials describe the impact as limited.
+EVT-85C2,safety_incident,3,"A battery storage unit installed by the program overheated near Riverton Elementary; 348 people were evacuated. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-1557,funding_win,1,Riverton won a $128M federal grant to expand the program.
+EVT-5051,misinformation_viral,3,"A video claiming community solar panels cause health problems has been shared 687 times. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-5ED0,policy_announcement,2,"The program will require heat pumps in all new construction, effective in January. Hundreds of households are affected."
+EVT-723D,outage,1,A fault in newly installed program equipment left 301 households dark for 7 hours. Officials describe the impact as limited.
+EVT-4588,policy_announcement,3,"New federal rules will change rebate eligibility for Riverton households starting in March. It is the most serious incident in the program's history, and local media are covering it heavily."
+EVT-2899,outage,2,A severe storm knocked out power to 394 Riverton homes for up to 10 hours. Hundreds of households are affected.
+EVT-B390,policy_announcement,1,"The program will require heat pumps in all new construction, effective in March. Officials describe the impact as limited."
+EVT-1657,policy_announcement,1,"The program will require heat pumps in all new construction, effective in October. Officials describe the impact as limited."
+EVT-A4B2,safety_incident,1,A gas leak unrelated to the program forced evacuation of 347 homes on the East Side. Officials describe the impact as limited.
+EVT-C8DD,policy_announcement,1,The state passed a law changing how community solar credits are calculated. Officials describe the impact as limited.
+EVT-1E25,funding_win,1,A state award of $155M will fund heat pumps for low-income households.
+EVT-D545,policy_announcement,2,The state passed a law changing how community solar credits are calculated. Hundreds of households are affected.
+EVT-62C1,funding_win,1,A state award of $115M will fund heat pumps for low-income households.
+EVT-4ECB,misinformation_viral,1,A program ad overstated rebates; screenshots are circulating widely on Facebook. Officials describe the impact as limited.
+EVT-97FE,funding_win,1,A state award of $242M will fund heat pumps for low-income households.
+EVT-1C84,funding_win,1,A state award of $248M will fund heat pumps for low-income households.
+EVT-3861,policy_announcement,2,"The program will require heat pumps in all new construction, effective in January. Hundreds of households are affected."
+EVT-B4CC,outage,3,"A severe storm knocked out power to 330 Riverton homes for up to 17 hours. It is the most serious incident in the program's history, and local media are covering it heavily."
